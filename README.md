@@ -1,4 +1,20 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<img width="1366" height="680" alt="dashboard" src="https://github.com/user-attachments/assets/68c407f1-fe48-4e3a-bcb1-d4ce3852ded8" />
+
+<p a<img width="1332" height="660" alt="full" src="https://github.com/user-attachments/assets/c3ba445c-7f4d-4f89-b857-831fdb4a2163" />
+   <img width="1047" height="582" alt="informtaion" src="https://github.com/user-attachments/assets/67560afa-5d50-43e6-96b7-a12ffc535719" />
+ <img width="925" height="636" alt="login" src="https://github.com/user-attachments/assets/e23de160-ba34-4f0a-98cb-abda464bfe22" />
+ <img width="1352" height="676" alt="searchtasks" src="https://github.com/user-attachments/assets/24f28ebc-6893-4a3d-a8d5-09c58ca44165" />
+
+<img width="1332" height="605" alt="taskadded" src="https://github.com/user-attachments/assets/a7ba1cbe-7535-42f8-a343-e1ca715c1342" />
+
+<img width="1332" height="605" alt="taskadded" src="https://github.com/user-attachments/assets/f58238f3-b9b9-4623-9bb2-bb0978d7f8e9" />
+<img width="963" height="633" alt="validation" src="https://github.com/user-attachments/assets/21676ae6-b428-4df6-a911-4a5d9eb7c3ec" />
+<img width="1230" height="696" alt="deletetask" src="https://github.com/user-attachments/assets/96d8a76b-b66b-461c-984c-1c23df22b89f" />
+
+
+![Uploading edit.png…]()
+
+lign="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
 <a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
